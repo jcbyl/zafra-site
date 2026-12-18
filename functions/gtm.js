@@ -1,4 +1,4 @@
-// GET /gtm.js — loads the Google Tag Manager container named in GTM_CONTAINER_ID (Pages env var).
+// GET /gtm — loads the Google Tag Manager container named in GTM_CONTAINER_ID (Pages env var).
 // The container id stays out of the page code: when the variable is not set this serves an empty script.
 const PATTERN = /^GTM-[A-Z0-9]{4,10}$/;
 
